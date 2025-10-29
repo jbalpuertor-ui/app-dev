@@ -1,3 +1,1 @@
-# app-dev
-This is my first GitHub repository!
-  
+Add info about favorite series
